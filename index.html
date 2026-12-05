@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Trang web cá nhân giới thiệu kỹ năng, dự án học tập và thông tin liên hệ của Nguyễn Thị Thanh Tuyền." />
+  <title>Nguyễn Thị Thanh Tuyền — Trang Web Cá Nhân</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#gioi-thieu">Nguyễn Thị Thanh Tuyền<span class="brand-dot">.</span></a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="primary-nav"
+        aria-label="Mở menu điều hướng">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav id="primary-nav" class="site-nav" aria-label="Điều hướng chính">
+        <a href="#gioi-thieu">Giới thiệu</a>
+        <a href="#ky-nang">Kỹ năng</a>
+        <a href="#du-an">Dự án</a>
+        <a href="#lien-he" class="nav-cta">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Phần giới thiệu chính -->
+    <section id="gioi-thieu" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Hồ sơ cá nhân · Phát triển Web</p>
+          <h1>Xin chào, mình là Nguyễn Thị Thanh Tuyền.</h1>
+          <p class="hero-lead">
+            Mình tập trung xây dựng giao diện web gọn nhẹ, dễ sử dụng và chuẩn ngữ nghĩa bằng HTML5, CSS3 và JavaScript
+            thuần.
+          </p>
+          <div class="hero-actions">
+            <a href="#du-an" class="btn btn-primary">Xem dự án đã làm</a>
+            <a href="#lien-he" class="btn btn-secondary">Gửi lời nhắn</a>
+          </div>
+        </div>
+
+        <aside class="profile-summary" aria-label="Thông tin tóm tắt">
+          <div class="avatar-box" aria-hidden="true">TT</div>
+          <dl class="info-list">
+            <div>
+              <dt>Vai trò</dt>
+              <dd>Lập trình viên Web Front-end</dd>
+            </div>
+            <div>
+              <dt>Khu vực</dt>
+              <dd>TP. Hồ Chí Minh, Việt Nam</dd>
+            </div>
+            <div>
+              <dt>Trạng thái</dt>
+              <dd class="status-available">Sẵn sàng nhận dự án học tập &amp; cộng tác</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Phần kỹ năng -->
+    <section id="ky-nang" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Năng lực cốt lõi</p>
+          <h2>Kỹ năng &amp; Công cụ</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card">
+            <h3>Nền tảng Giao diện</h3>
+            <p>Xây dựng cấu trúc tài liệu HTML5 chuẩn tiếp cận (a11y) và bố cục linh hoạt với Flexbox, CSS Grid cùng hệ
+              thống biến CSS.</p>
+            <ul class="tag-list">
+              <li>HTML5 Semantic</li>
+              <li>CSS3 Responsive</li>
+              <li>CSS Variables</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>JavaScript Thuần</h3>
+            <p>Xử lý sự kiện DOM, kiểm tra dữ liệu biểu mẫu trực tiếp và kết nối API bất đồng bộ bằng Fetch API mà không
+              cần thư viện ngoài.</p>
+            <ul class="tag-list">
+              <li>ES6+</li>
+              <li>DOM &amp; Events</li>
+              <li>Fetch API</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3>Quy trình &amp; Triển khai</h3>
+            <p>Quản lý mã nguồn bằng Git, kiểm tra lỗi giao diện trên thiết bị di động qua DevTools và xuất bản website
+              tĩnh lên GitHub Pages.</p>
+            <ul class="tag-list">
+              <li>Git / GitHub</li>
+              <li>DevTools Debug</li>
+              <li>Apps Script</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phần dự án -->
+    <section id="du-an" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-kicker">Sản phẩm thực hành</p>
+          <h2>Dự án tiêu biểu</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-meta">01 · Quản lý cá nhân</div>
+            <h3>Sổ Ghi Chép Chi Tiêu</h3>
+            <p>Ứng dụng ghi nhận thu chi hằng ngày lưu dữ liệu trên trình duyệt, lọc theo tháng và tự động tính tổng số
+              dư.</p>
+            <div class="project-footer">
+              <span class="mono-note">HTML · CSS · LocalStorage</span>
+              <a href="#lien-he" class="text-link">Trao đổi thêm</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-meta">02 · Công cụ học tập</div>
+            <h3>Đồng Hồ Tập Trung Pomodoro</h3>
+            <p>Bộ đếm thời gian học tập 25/5 phút tùy chỉnh chu kỳ, lưu số phiên hoàn thành và thông báo trực quan trên
+              giao diện.</p>
+            <div class="project-footer">
+              <span class="mono-note">Vanilla JS · CSS Grid</span>
+              <a href="#lien-he" class="text-link">Trao đổi thêm</a>
+            </div>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-meta">03 · Biểu mẫu trực tuyến</div>
+            <h3>Cổng Đăng Ký Sự Kiện</h3>
+            <p>Trang giới thiệu sự kiện kèm biểu mẫu kiểm tra hợp lệ và gửi thẳng dữ liệu đăng ký về Google Sheets qua
+              Apps Script.</p>
+            <div class="project-footer">
+              <span class="mono-note">Form Validation · GAS</span>
+              <a href="#lien-he" class="text-link">Trao đổi thêm</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Phần biểu mẫu liên hệ -->
+    <section id="lien-he" class="section">
+      <div class="container contact-layout">
+        <div class="contact-intro">
+          <p class="section-kicker">Kết nối</p>
+          <h2>Liên hệ với mình</h2>
+          <p>
+            Nếu bạn muốn trao đổi về học tập, góp ý giao diện hoặc hợp tác dự án nhỏ, hãy để lại lời nhắn qua biểu mẫu
+            bên cạnh.
+          </p>
+          <ul class="contact-details">
+            <li><strong>Email:</strong> <span>thanhtuyen.dev@example.com</span></li>
+            <li><strong>GitHub:</strong> <span>github.com/thanhtuyen-dev</span></li>
+          </ul>
+        </div>
+
+        <form id="contact-form" name="contact-form" class="contact-form card" novalidate>
+          <div class="form-group">
+            <label for="fullName">Họ và tên <span aria-hidden="true">*</span></label>
+            <input type="text" id="fullName" name="fullName" placeholder="Ví dụ: Nguyễn Văn An" autocomplete="name"
+              required />
+            <span class="field-error" id="fullName-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email liên hệ <span aria-hidden="true">*</span></label>
+            <input type="email" id="email" name="email" placeholder="ban@example.com" autocomplete="email" required />
+            <span class="field-error" id="email-error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Chủ đề</label>
+            <input type="text" id="subject" name="subject" placeholder="Hợp tác dự án / Hỏi đáp học tập" />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Nội dung lời nhắn <span aria-hidden="true">*</span></label>
+            <textarea id="message" name="message" rows="4"
+              placeholder="Nhập nội dung bạn muốn trao đổi (tối thiểu 10 ký tự)..." required></textarea>
+            <span class="field-error" id="message-error" aria-live="polite"></span>
+          </div>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+          <button type="submit" id="submit-btn" class="btn btn-primary btn-full">
+            Gửi lời nhắn
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Nguyễn Thị Thanh Tuyền. Xây dựng bằng HTML5, CSS3 &amp; Vanilla JS.
+      </p>
+      <a href="#gioi-thieu" class="text-link">Lên đầu trang</a>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+
+</html>
